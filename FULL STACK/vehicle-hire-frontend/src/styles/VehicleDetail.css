@@ -1,0 +1,42 @@
+.vehicle-detail {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px auto;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 500px;
+}
+
+.vehicle-detail img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.vehicle-detail h2 {
+    color: #333;
+}
+
+.vehicle-detail p {
+    color: #666;
+    font-size: 16px;
+}
+
+.booking-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+}
+
+.booking-button:hover {
+    background-color: #0056b3;
+}

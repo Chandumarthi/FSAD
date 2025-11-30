@@ -1,0 +1,52 @@
+/* Background styling */
+.home-container {
+    background: url("/images/background.jpg") no-repeat center center fixed;
+    height: 100vh; /* Full screen */
+    width: 100vw;  /* Full width */
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    text-align: center;
+    position: relative;
+    border: none; /* Remove borders for full width */
+    border-radius: 0; /* Remove rounded corners */
+    margin: 0; /* Remove margin */
+    padding: 0; /* Ensure it covers the screen */
+    background-size: cover; /* Make image cover full screen */
+}
+
+/* Overlay effect */
+.overlay {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 40px;
+    border-radius: 10px;
+    color: white;
+}
+
+/* Headings */
+.overlay h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* Paragraph */
+.overlay p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* Button */
+.explore-btn {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    color: white;
+    background: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: #45a049;
+}

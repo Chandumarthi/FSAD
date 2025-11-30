@@ -1,0 +1,13 @@
+.booking-page {
+    text-align: center;
+    padding: 20px;
+}
+
+.booking-details {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background: white;
+    border-radius: 100px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}

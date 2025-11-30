@@ -1,0 +1,13 @@
+.footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px; /* Increased padding */
+    height: 5px; /* Enlarged height */
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    font-size: 12px; /* Enlarged text */
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0);
+}

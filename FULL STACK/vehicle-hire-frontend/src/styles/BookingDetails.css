@@ -1,0 +1,110 @@
+.booking-details {
+    background: white;
+    padding: 30px;  /* Increase padding */
+    padding-top: 10px;
+    border-radius: 10px;
+    margin: 20px auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 600px; /* Increase width */
+    width: 100%; /* Ensure full width of container */
+    margin-top: 30px;
+}
+
+.booking-details h3 {
+    
+    font-size: 24px; /* Increase title size */
+    font-weight: bold;
+    color: #3F2760;
+}
+
+.booking-details label {
+    
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: left;
+    font-size: 16px; /* Increase label font size */
+    color: #3F2760;
+}
+
+.booking-details input {
+    
+    width: 90%; /* Full width */
+    padding: 12px; /* Bigger input fields */
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    font-size: 16px; /* Increase text size */
+}
+
+.total-price {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 15px;
+    color: #3F2760;
+}
+
+.submit-button {
+    width: 100%; /* Full width button */
+    padding: 12px; /* Bigger button */
+    font-size: 18px;
+    background-color: #4A74F8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.submit-button:hover {
+    background-color: #365EDC;
+}
+
+/* Booking Summary Table */
+.booking-summary {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f9f9f9;  /* Light background for table section */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.booking-summary h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #3F2760;
+    margin-bottom: 20px;
+}
+
+.booking-summary table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.booking-summary th,
+.booking-summary td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+    font-size: 16px;
+}
+
+.booking-summary th {
+    background-color: #4A74F8;
+    color: white;
+    font-weight: bold;
+}
+
+.booking-summary tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.booking-summary tr:hover {
+    background-color: #e0e0e0; /* Hover effect on rows */
+}
+
+.booking-summary td {
+    color: #3F2760;
+}
